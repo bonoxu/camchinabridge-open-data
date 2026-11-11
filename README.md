@@ -7,11 +7,11 @@ Four small, machine-readable datasets for importers, exporters, researchers, jou
 | `data/uk-china-import-pulse.csv` | UK imports from China: latest quarter vs the same quarter a year earlier, by HS chapter and heading, plus quarterly totals since 2019 | 59 | Open Government Licence v3.0 (HMRC data, Crown copyright) |
 | `data/uk-china-export-pulse.csv` | UK exports to China: latest quarter vs the same quarter a year earlier, by HS chapter and heading, precious metals (HS 71) separately, plus quarterly totals since 2019 | 90 | Open Government Licence v3.0 (HMRC data, Crown copyright) |
 | `data/china-eu-trade-pulse.csv` | Imports from China into each EU member state (26 countries, `country_code` column): latest quarter vs a year earlier, by HS chapter and heading, plus quarterly totals since 2019 | 1534 | Source: Eurostat (re-use with acknowledgement) |
-| `data/china-holidays-factory-closures.csv` | China's public holidays, make-up working days (调休) and estimated Chinese New Year factory closures | 19 | CC BY 4.0 (compilation and estimates); official dates are public facts |
+| `data/china-holidays-factory-closures.csv` | China's public holidays, make-up working days (调休) and estimated Chinese New Year factory closures | 27 | CC BY 4.0 (compilation and estimates); official dates are public facts |
 
 All four are described in `datapackage.json` ([Frictionless Data](https://specs.frictionlessdata.io/) Data Package), so tools such as `frictionless validate datapackage.json` can read the schema directly.
 
-Version **2026.10.1** (Import, Export and China–EU Pulses cover Q2 2026 vs Q2 2025; holiday dates checked 27 September 2026).
+Version **2026.11** (Import, Export and China–EU Pulses cover Q2 2026 vs Q2 2025; holiday dates checked 11 November 2026, with the official 2027 State Council notice).
 
 ## 1. UK-China Import Pulse
 
@@ -99,7 +99,7 @@ Subscribable calendar: <https://camchinabridge.co.uk/china-holidays.ics>
 One row per holiday period, make-up working day, or estimate:
 
 - **2026, official:** every holiday period and make-up working day in the State Council General Office notice 国办发明电〔2025〕7号 (4 November 2025).
-- **2027, provisional:** only the statutory days fixed by the national holiday regulations (全国年节及纪念日放假办法, as amended from 1 January 2025). The 2027 notice will add bridged days and make-up working days, so the real breaks will be longer. Qingming, Dragon Boat and Mid-Autumn 2027 are left out until the notice gives their dates.
+- **2027, official:** every holiday period and make-up working day in the State Council General Office notice 国办发明电〔2026〕10号 (5 November 2026).
 - **Estimates:** Cambridge China Bridge's estimate of the 2027 pre-Chinese-New-Year factory rush and the real factory closure, which runs well beyond the statutory days. These are our judgement, not official dates, and are marked `status = estimate`.
 
 Canton Fair dates on the live calendar are not included.
@@ -124,19 +124,19 @@ Canton Fair dates on the live calendar are not included.
 ## How it is updated
 
 - **Import, Export and China–EU Pulses:** rebuilt each month from the HMRC and Eurostat APIs (Eurostat also publishes each month around the middle of the following month). HMRC publishes a month's figures around the middle of the following month, so the file changes when a new quarter is complete (roughly February, May, August and November) or when HMRC revises figures. Each refresh gets a new version number (`YYYY.MM`).
-- **Holidays:** updated the day the State Council publishes the next year's notice (usually in the autumn), at which point the 2027 rows become `official` and gain make-up working days.
+- **Holidays:** updated the day the State Council publishes the next year's notice (usually in the autumn).
 
 The live site is always the most current copy; this repository mirrors it.
 
 ## How to cite
 
-> Cambridge China Bridge (2026). *UK-China Import Pulse*, Q2 2026 (version 2026.10.1). https://camchinabridge.co.uk/uk-china-import-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
+> Cambridge China Bridge (2026). *UK-China Import Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/uk-china-import-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
 
-> Cambridge China Bridge (2026). *UK-China Export Pulse*, Q2 2026 (version 2026.10.1). https://camchinabridge.co.uk/uk-china-export-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
+> Cambridge China Bridge (2026). *UK-China Export Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/uk-china-export-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
 
-> Cambridge China Bridge (2026). *China-EU Trade Pulse*, Q2 2026 (version 2026.10.1). https://camchinabridge.co.uk/china-eu-trade-pulse/. Source: Eurostat (Comext, DS-045409); quarterly figures calculated by Cambridge China Bridge.
+> Cambridge China Bridge (2026). *China-EU Trade Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/china-eu-trade-pulse/. Source: Eurostat (Comext, DS-045409); quarterly figures calculated by Cambridge China Bridge.
 
-> Cambridge China Bridge (2026). *China public holidays and factory closures* (version 2026.10.1). https://camchinabridge.co.uk/tools/china-holiday-calendar/. Official dates from State Council notices.
+> Cambridge China Bridge (2026). *China public holidays and factory closures* (version 2026.11). https://camchinabridge.co.uk/tools/china-holiday-calendar/. Official dates from State Council notices.
 
 `CITATION.cff` gives the same in machine-readable form (GitHub shows a "Cite this repository" button from it).
 

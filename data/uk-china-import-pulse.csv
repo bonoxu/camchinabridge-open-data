@@ -2,13 +2,13 @@
 # Cite as: Cambridge China Bridge, UK-China Import Pulse, with a link to the page above.
 # Contains HMRC overseas trade statistics (UK imports from China), Open Government Licence v3.0.
 section,code,description,period,value_gbp,previous_period,previous_value_gbp,change_pct,gbp_per_kg
-total,,All UK imports from China,Q2 2026,16189294555,Q2 2025,14331531522,13,
+total,,All UK imports from China,Q2 2026,16192829156,Q2 2025,14331531522,13,
 largest chapter (HS2),85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",Q2 2026,3570754255,Q2 2025,3420083983,4.4,14.01
 largest chapter (HS2),84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",Q2 2026,2892691486,Q2 2025,2683284387,7.8,8.98
 largest chapter (HS2),87,"Vehicles other than railway or tramway rolling-stock, and parts and accessories thereof",Q2 2026,2129513329,Q2 2025,1297663558,64.1,7.53
 largest chapter (HS2),94,"Furniture; medical and surgical furniture; bedding, mattresses, mattress supports,cushions and similar stuffed furnishings; lamps and lighting fittings, not elsewhere specified; illuminated signs, illuminated name-plates and the like; prefabricated b",Q2 2026,1053885151,Q2 2025,1018319200,3.5,2.95
 largest chapter (HS2),73,Articles of iron or steel,Q2 2026,670409778,Q2 2025,428202162,56.6,2.45
-largest chapter (HS2),39,Plastics and plastic products,Q2 2026,515310616,Q2 2025,478493056,7.7,2.3
+largest chapter (HS2),39,Plastics and plastic products,Q2 2026,518845217,Q2 2025,478493056,8.4,2.25
 largest chapter (HS2),95,"Toys, games and sports requisites; parts and accessories thereof",Q2 2026,491364321,Q2 2025,576914534,-14.8,4.76
 largest chapter (HS2),90,"Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof",Q2 2026,356142114,Q2 2025,340600914,4.6,21.03
 largest chapter (HS2),61,"Articles of apparel and clothing accessories, knitted or crocheted",Q2 2026,290707373,Q2 2025,285789179,1.7,15.47
@@ -59,5 +59,5 @@ quarterly total,,All UK imports from China,Q1 2025,15410877277,,,,
 quarterly total,,All UK imports from China,Q2 2025,14331531522,,,,
 quarterly total,,All UK imports from China,Q3 2025,15698856743,,,,
 quarterly total,,All UK imports from China,Q4 2025,17017551982,,,,
-quarterly total,,All UK imports from China,Q1 2026,16667538437,,,,
-quarterly total,,All UK imports from China,Q2 2026,16189294555,,,,
+quarterly total,,All UK imports from China,Q1 2026,16668064480,,,,
+quarterly total,,All UK imports from China,Q2 2026,16192829156,,,,

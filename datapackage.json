@@ -3,7 +3,7 @@
   "name": "camchinabridge-open-data",
   "title": "Cambridge China Bridge open data: UK-China Import and Export Pulses, China-EU Trade Pulse and China holiday and factory-closure calendar",
   "description": "Four small datasets published by Cambridge China Bridge for importers, exporters and researchers: quarterly summaries of UK imports from China and UK exports to China derived from HMRC overseas trade statistics, a quarterly summary of imports from China into each EU member state derived from Eurostat Comext, and China's public holidays, make-up working days and estimated Chinese New Year factory closures taken from State Council notices.",
-  "version": "2026.10.1",
+  "version": "2026.11",
   "created": "2026-10-14T00:00:00Z",
   "homepage": "https://camchinabridge.co.uk/uk-china-import-pulse/",
   "keywords": [
@@ -390,7 +390,7 @@
       "profile": "tabular-data-resource",
       "name": "china-holidays-factory-closures",
       "title": "China public holidays, make-up working days and factory-closure estimates",
-      "description": "Mainland China public holiday periods and make-up working days for 2026 from the State Council General Office notice; provisional 2027 statutory days from the national holiday regulations (only dates fixed by the regulations; Qingming, Dragon Boat and Mid-Autumn 2027 are omitted until the 2027 notice is published); and Cambridge China Bridge's own estimates of the Chinese New Year 2027 factory rush and closure. Same dates as https://camchinabridge.co.uk/china-holidays.ics, excluding Canton Fair events.",
+      "description": "Mainland China public holiday periods and make-up working days for 2026 and 2027 from the State Council General Office notices (国办发明电〔2025〕7号 and 国办发明电〔2026〕10号); and Cambridge China Bridge's own estimates of the Chinese New Year 2027 factory rush and closure. Same dates as https://camchinabridge.co.uk/china-holidays.ics, excluding Canton Fair events.",
       "path": "data/china-holidays-factory-closures.csv",
       "format": "csv",
       "mediatype": "text/csv",
