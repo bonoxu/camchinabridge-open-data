@@ -11,7 +11,7 @@ Four small, machine-readable datasets for importers, exporters, researchers, jou
 
 All four are described in `datapackage.json` ([Frictionless Data](https://specs.frictionlessdata.io/) Data Package), so tools such as `frictionless validate datapackage.json` can read the schema directly.
 
-Version **2026.11** (Import, Export and China–EU Pulses cover Q2 2026 vs Q2 2025; holiday dates checked 11 November 2026, with the official 2027 State Council notice).
+Version **2027.01** (Import, Export and China–EU Pulses cover Q3 2026 vs Q3 2025; holiday dates checked 11 November 2026, with the official 2027 State Council notice).
 
 ## 1. UK-China Import Pulse
 
@@ -130,13 +130,13 @@ The live site is always the most current copy; this repository mirrors it.
 
 ## How to cite
 
-> Cambridge China Bridge (2026). *UK-China Import Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/uk-china-import-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
+> Cambridge China Bridge (2027). *UK-China Import Pulse*, Q3 2026 (version 2027.01). https://camchinabridge.co.uk/uk-china-import-pulse/. Contains HMRC data © Crown copyright 2027, licensed under the Open Government Licence v3.0.
 
-> Cambridge China Bridge (2026). *UK-China Export Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/uk-china-export-pulse/. Contains HMRC data © Crown copyright 2026, licensed under the Open Government Licence v3.0.
+> Cambridge China Bridge (2027). *UK-China Export Pulse*, Q3 2026 (version 2027.01). https://camchinabridge.co.uk/uk-china-export-pulse/. Contains HMRC data © Crown copyright 2027, licensed under the Open Government Licence v3.0.
 
-> Cambridge China Bridge (2026). *China-EU Trade Pulse*, Q2 2026 (version 2026.11). https://camchinabridge.co.uk/china-eu-trade-pulse/. Source: Eurostat (Comext, DS-045409); quarterly figures calculated by Cambridge China Bridge.
+> Cambridge China Bridge (2027). *China-EU Trade Pulse*, Q3 2026 (version 2027.01). https://camchinabridge.co.uk/china-eu-trade-pulse/. Source: Eurostat (Comext, DS-045409); quarterly figures calculated by Cambridge China Bridge.
 
-> Cambridge China Bridge (2026). *China public holidays and factory closures* (version 2026.11). https://camchinabridge.co.uk/tools/china-holiday-calendar/. Official dates from State Council notices.
+> Cambridge China Bridge (2027). *China public holidays and factory closures* (version 2027.01). https://camchinabridge.co.uk/tools/china-holiday-calendar/. Official dates from State Council notices.
 
 `CITATION.cff` gives the same in machine-readable form (GitHub shows a "Cite this repository" button from it).
 

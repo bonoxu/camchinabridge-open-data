@@ -3,7 +3,7 @@
   "name": "camchinabridge-open-data",
   "title": "Cambridge China Bridge open data: UK-China Import and Export Pulses, China-EU Trade Pulse and China holiday and factory-closure calendar",
   "description": "Four small datasets published by Cambridge China Bridge for importers, exporters and researchers: quarterly summaries of UK imports from China and UK exports to China derived from HMRC overseas trade statistics, a quarterly summary of imports from China into each EU member state derived from Eurostat Comext, and China's public holidays, make-up working days and estimated Chinese New Year factory closures taken from State Council notices.",
-  "version": "2026.11",
+  "version": "2027.01",
   "created": "2026-10-14T00:00:00Z",
   "homepage": "https://camchinabridge.co.uk/uk-china-import-pulse/",
   "keywords": [

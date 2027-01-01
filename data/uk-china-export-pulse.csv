@@ -1,37 +1,37 @@
-# UK-China Export Pulse, Q2 2026 compared with Q2 2025. Source: https://camchinabridge.co.uk/uk-china-export-pulse/
+# UK-China Export Pulse, Q3 2026 compared with Q3 2025. Source: https://camchinabridge.co.uk/uk-china-export-pulse/
 # Cite as: Cambridge China Bridge, UK-China Export Pulse, with a link to the page above.
 # Contains HMRC overseas trade statistics (UK exports to China), Open Government Licence v3.0.
 section,code,description,period,value_gbp,previous_period,previous_value_gbp,change_pct,gbp_per_kg
-total,,All UK exports to China excluding precious metals (HS 71),Q2 2026,2960465970,Q2 2025,3327276025,-11,
-"precious metals (HS2 71, reported separately)",71,"Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",Q2 2026,12584623760,Q2 2025,3539018382,255.6,99050.19
-largest chapter (HS2),84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",Q2 2026,738227964,Q2 2025,684632728,7.8,76.54
-largest chapter (HS2),87,"Vehicles other than railway or tramway rolling-stock, and parts and accessories thereof",Q2 2026,514092713,Q2 2025,688624076,-25.3,30.44
-largest chapter (HS2),74,Copper and articles thereof,Q2 2026,246081429,Q2 2025,182652846,34.7,8.48
-largest chapter (HS2),30,Pharmaceutical products,Q2 2026,214135914,Q2 2025,272426554,-21.4,364.52
-largest chapter (HS2),90,"Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof",Q2 2026,192973273,Q2 2025,224168159,-13.9,249.48
-largest chapter (HS2),85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",Q2 2026,176387716,Q2 2025,163882101,7.6,119.39
-largest chapter (HS2),27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",Q2 2026,128760293,Q2 2025,338843434,-62,0.74
-largest chapter (HS2),39,Plastics and plastic products,Q2 2026,72028375,Q2 2025,74046159,-2.7,9.58
-largest chapter (HS2),22,"Beverages, spirits and vinegar",Q2 2026,58231158,Q2 2025,52472168,11,5.91
-largest chapter (HS2),38,Miscellaneous chemical products,Q2 2026,58074950,Q2 2025,63131683,-8,9.41
-largest chapter (HS2),88,"Aircraft, spacecraft, and parts thereof",Q2 2026,55823629,Q2 2025,60760857,-8.1,251.36
-largest chapter (HS2),02,Meat and edible meat offal,Q2 2026,40852863,Q2 2025,47222536,-13.5,1.19
-fastest-rising heading (HS4),8481,"Taps, cocks, valves and similar appliances for pipes, boiler shells, tanks, vats or the like, incl. pressure-reducing valves and thermostatically controlled valves; parts thereof",Q2 2026,42804679,Q2 2025,30982021,38.2,73.31
-fastest-rising heading (HS4),9013,"Lasers (excl. laser diodes); other optical appliances and instruments, n.e.s. in chapter 90",Q2 2026,18197323,Q2 2025,13306905,36.8,424.72
-fastest-rising heading (HS4),7404,"Waste and scrap, of copper (excl. ingots or other similar unwrought shapes, of remelted copper waste and scrap, ashes and residues containing copper, and waste and scrap of primary cells, primary batteries and electric accumulators)",Q2 2026,243928605,Q2 2025,180897294,34.8,8.43
-fastest-rising heading (HS4),8807,"Parts of aircraft and spacecraft of heading 8801, 8802 or 8806, n.e.s.",Q2 2026,54872339,Q2 2025,41268726,33,258.83
-fastest-rising heading (HS4),3304,"Beauty or make-up preparations and preparations for the care of the skin, incl. sunscreen or suntan preparations (excl. medicaments); manicure or pedicure preparations",Q2 2026,17786164,Q2 2025,13970652,27.3,47.13
-fastest-rising heading (HS4),8411,"Turbojets, turbopropellers and other gas turbines",Q2 2026,452747177,Q2 2025,357224019,26.7,2556.55
-fastest-rising heading (HS4),8537,"Boards, panels, consoles, desks, cabinets and other bases, equipped with two or more apparatus of heading 8535 or 8536, for electric control or the distribution of electricity, incl. those incorporating instruments or apparatus of chapter 90, and num",Q2 2026,21707871,Q2 2025,17153418,26.6,246.17
-fastest-rising heading (HS4),8414,"Air or vacuum pumps (excl. gas compound elevators and pneumatic elevators and conveyors); air or other gas compressors and fans; ventilating or recycling hoods incorporating a fan, whether or not fitted with filters; gas-tight biological safety cabin",Q2 2026,13540805,Q2 2025,10739358,26.1,27.28
-steepest-falling heading (HS4),2709,"Petroleum oils and oils obtained from bituminous minerals, crude",Q2 2026,105314679,Q2 2025,327885476,-67.9,0.75
-steepest-falling heading (HS4),0302,"Fish, fresh or chilled (excl. fish fillets and other fish meat of heading 0304)",Q2 2026,15444673,Q2 2025,40521618,-61.9,7.28
-steepest-falling heading (HS4),8413,"Pumps for liquids, whether or not fitted with a measuring device (excl. ceramic pumps and secretion aspirating pumps for medical use and medical pumps carried on or implanted in the body); liquid elevators (excl. pumps); parts thereof",Q2 2026,17627547,Q2 2025,29926179,-41.1,51.82
-steepest-falling heading (HS4),8486,"Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in note 11 C to chapter",Q2 2026,16265647,Q2 2025,27093316,-40,338.94
-steepest-falling heading (HS4),9012,"Electron microscopes, proton microscopes and diffraction apparatus",Q2 2026,10421338,Q2 2025,16385418,-36.4,220.67
-steepest-falling heading (HS4),8708,"Parts and accessories for tractors, motor vehicles for the transport of ten or more persons, motor cars and other motor vehicles principally designed for the transport of persons, motor vehicles for the transport of goods and special purpose motor ve",Q2 2026,18686213,Q2 2025,28992542,-35.5,21.97
-steepest-falling heading (HS4),9031,"Measuring or checking instruments, appliances and machines not elsewhere specified in chapter 90; profile projectors",Q2 2026,25721298,Q2 2025,38622589,-33.4,181.51
-steepest-falling heading (HS4),8703,"Motor cars and other motor vehicles principally designed for the transport of <10 persons, incl. station wagons and racing cars (excl. motor vehicles of heading 8702)",Q2 2026,459956831,Q2 2025,649299978,-29.2,29.54
+total,,All UK exports to China excluding precious metals (HS 71),Q3 2026,3524417139,Q3 2025,3086356897,14.2,
+"precious metals (HS2 71, reported separately)",71,"Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",Q3 2026,8130710418,Q3 2025,3290168484,147.1,82559.53
+largest chapter (HS2),84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",Q3 2026,810540026,Q3 2025,581013350,39.5,77.62
+largest chapter (HS2),87,"Vehicles other than railway or tramway rolling-stock, and parts and accessories thereof",Q3 2026,595428409,Q3 2025,749092784,-20.5,30.52
+largest chapter (HS2),27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",Q3 2026,340993689,Q3 2025,236664111,44.1,0.58
+largest chapter (HS2),74,Copper and articles thereof,Q3 2026,296514749,Q3 2025,157129322,88.7,9.62
+largest chapter (HS2),90,"Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof",Q3 2026,248367439,Q3 2025,212436066,16.9,272.3
+largest chapter (HS2),30,Pharmaceutical products,Q3 2026,234674661,Q3 2025,274829049,-14.6,322.9
+largest chapter (HS2),85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",Q3 2026,201703956,Q3 2025,159807552,26.2,118.19
+largest chapter (HS2),39,Plastics and plastic products,Q3 2026,71999883,Q3 2025,71021585,1.4,10.36
+largest chapter (HS2),88,"Aircraft, spacecraft, and parts thereof",Q3 2026,69348418,Q3 2025,44761417,54.9,308.02
+largest chapter (HS2),22,"Beverages, spirits and vinegar",Q3 2026,65576417,Q3 2025,47045750,39.4,6.44
+largest chapter (HS2),38,Miscellaneous chemical products,Q3 2026,59024912,Q3 2025,63191562,-6.6,10.25
+largest chapter (HS2),73,Articles of iron or steel,Q3 2026,52271193,Q3 2025,28949957,80.6,9.25
+fastest-rising heading (HS4),8411,"Turbojets, turbopropellers and other gas turbines",Q3 2026,471358625,Q3 2025,247646254,90.3,2105.6
+fastest-rising heading (HS4),7404,"Waste and scrap, of copper (excl. ingots or other similar unwrought shapes, of remelted copper waste and scrap, ashes and residues containing copper, and waste and scrap of primary cells, primary batteries and electric accumulators)",Q3 2026,293682526,Q3 2025,154433418,90.2,9.56
+fastest-rising heading (HS4),3002,"Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera and other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines, toxins, cultures",Q3 2026,66436496,Q3 2025,37498233,77.2,4530.89
+fastest-rising heading (HS4),8708,"Parts and accessories for tractors, motor vehicles for the transport of ten or more persons, motor cars and other motor vehicles principally designed for the transport of persons, motor vehicles for the transport of goods and special purpose motor ve",Q3 2026,42859934,Q3 2025,24232048,76.9,57.94
+fastest-rising heading (HS4),8537,"Boards, panels, consoles, desks, cabinets and other bases, equipped with two or more apparatus of heading 8535 or 8536, for electric control or the distribution of electricity, incl. those incorporating instruments or apparatus of chapter 90, and num",Q3 2026,25498106,Q3 2025,14547182,75.3,257.61
+fastest-rising heading (HS4),8413,"Pumps for liquids, whether or not fitted with a measuring device (excl. ceramic pumps and secretion aspirating pumps for medical use and medical pumps carried on or implanted in the body); liquid elevators (excl. pumps); parts thereof",Q3 2026,34722592,Q3 2025,21840281,59,47.04
+fastest-rising heading (HS4),8807,"Parts of aircraft and spacecraft of heading 8801, 8802 or 8806, n.e.s.",Q3 2026,68001344,Q3 2025,43195930,57.4,310.96
+fastest-rising heading (HS4),2709,"Petroleum oils and oils obtained from bituminous minerals, crude",Q3 2026,303831160,Q3 2025,212146448,43.2,0.57
+steepest-falling heading (HS4),3004,"Medicaments consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses ""incl. those for transdermal administration"" or in forms or packings for retail sale (excl. goods of heading 3002, 3005 or 3006)",Q3 2026,158015856,Q3 2025,228916477,-31,330.46
+steepest-falling heading (HS4),8409,Parts suitable for use solely or principally with internal combustion piston engine of heading 8407 or 8408,Q3 2026,15023728,Q3 2025,20086703,-25.2,17.32
+steepest-falling heading (HS4),8703,"Motor cars and other motor vehicles principally designed for the transport of <10 persons, incl. station wagons and racing cars (excl. motor vehicles of heading 8702)",Q3 2026,544851247,Q3 2025,709935661,-23.3,29.24
+steepest-falling heading (HS4),8517,"Telephone sets, incl. smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, incl. apparatus for communication in a wired or wireless ne",Q3 2026,12715904,Q3 2025,16476786,-22.8,513.23
+steepest-falling heading (HS4),7602,"Waste and scrap, of aluminium (excl. slags, scale and the like from iron and steel production, containing recoverable aluminium in the form of silicates, ingots or other similar unwrought shapes, of remelted waste and scrap, of aluminium, ashes and r",Q3 2026,21336550,Q3 2025,26964830,-20.9,1.97
+steepest-falling heading (HS4),3822,"Diagnostic or laboratory reagents on a backing, prepared diagnostic or laboratory reagents whether or not on a backing, whether or not put up in the form of kits (excl.those of heading 3006); certified reference materials",Q3 2026,18027636,Q3 2025,21926408,-17.8,162.4
+steepest-falling heading (HS4),8408,"Compression-ignition internal combustion piston engine ""diesel or semi-diesel engine""",Q3 2026,50218423,Q3 2025,58659661,-14.4,16.85
+steepest-falling heading (HS4),7502,Unwrought nickel,Q3 2026,12224832,Q3 2025,14110688,-13.4,15.06
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q1 2019,3432443156,,,,
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q2 2019,3913333839,,,,
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q3 2019,4637400558,,,,
@@ -60,8 +60,9 @@ quarterly total,,All UK exports to China excluding precious metals (HS 71),Q1 20
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q2 2025,3327276025,,,,
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q3 2025,3086356897,,,,
 quarterly total,,All UK exports to China excluding precious metals (HS 71),Q4 2025,3204498976,,,,
-quarterly total,,All UK exports to China excluding precious metals (HS 71),Q1 2026,2501799220,,,,
-quarterly total,,All UK exports to China excluding precious metals (HS 71),Q2 2026,2960465970,,,,
+quarterly total,,All UK exports to China excluding precious metals (HS 71),Q1 2026,2501803311,,,,
+quarterly total,,All UK exports to China excluding precious metals (HS 71),Q2 2026,2977112606,,,,
+quarterly total,,All UK exports to China excluding precious metals (HS 71),Q3 2026,3524417139,,,,
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q1 2019,1587934164,,,,
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q2 2019,1891409035,,,,
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q3 2019,1084288313,,,,
@@ -92,3 +93,4 @@ quarterly precious metals (HS2 71),71,Precious metals and stones,Q3 2025,3290168
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q4 2025,2446682803,,,,
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q1 2026,2398189257,,,,
 quarterly precious metals (HS2 71),71,Precious metals and stones,Q2 2026,12584623760,,,,
+quarterly precious metals (HS2 71),71,Precious metals and stones,Q3 2026,8130710418,,,,
